@@ -1,0 +1,13 @@
+[project]
+name = "adventofcode-2026"
+version = "0.1.0"
+description = "My solutions to the 2026 edition of adventofcode"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "advent-of-code-data>=2.1.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "parse>=1.22.4",
+    "scipy>=1.18.1",
+]
